@@ -783,9 +783,9 @@ dialog::backdrop {
 
   <div class="filter-row">
     <div class="filter-pills" role="group" aria-label="Filter projects">
-      <button type="button" class="fp active" data-filter="all" aria-pressed="true">All <span class="cnt">16</span></button>
+      <button type="button" class="fp active" data-filter="all" aria-pressed="true">All <span class="cnt">17</span></button>
       <button type="button" class="fp" data-filter="client" aria-pressed="false">Client work <span class="cnt">7</span></button>
-      <button type="button" class="fp" data-filter="app" aria-pressed="false">Independent apps <span class="cnt">6</span></button>
+      <button type="button" class="fp" data-filter="app" aria-pressed="false">Independent apps <span class="cnt">7</span></button>
       <button type="button" class="fp" data-filter="concept" aria-pressed="false">Concepts <span class="cnt">3</span></button>
     </div>
     <button type="button" class="motion-toggle" id="motion" aria-pressed="false">Pause motion</button>
@@ -960,6 +960,23 @@ var P = [
     ],
     "status": "Interactive experiment",
     "linkLabel": "Play a run"
+  },
+  {
+    "n": "Odyssey",
+    "g": "p",
+    "kind": "An interactive 3D space observatory",
+    "u": "https://odyssey-space-observatory.vercel.app/",
+    "bg": "#091324",
+    "fg": "#c5e6ff",
+    "line": "From the lunar surface to the cosmic web",
+    "d": "Odyssey uses Three.js to explore distance and motion at different scales. Follow an Earth–Moon flight from liftoff to touchdown, or step back and watch the planets move around the Sun.",
+    "f": [
+      "Choose from 17 destinations and switch between forward and rear flight views.",
+      "Speed up orbital time or zoom out from the Moon’s orbit to the observable universe.",
+      "Open Telescope Live to explore lunar imagery and scrub through Moon phases."
+    ],
+    "status": "Independent project",
+    "linkLabel": "Explore Odyssey"
   },
   {
     "n": "Dream Portals",
@@ -1349,6 +1366,14 @@ var S = {
   "A Dot": function () {
     var q = "M25 25H55V115H85V55H115V125H145V45H175";
     return '<svg viewBox="0 0 200 150" aria-hidden="true"><path d="M10 10H190V140H10Z M40 10V90M70 40V140M100 10V70M130 60V140M160 10V100" fill="none" stroke="currentColor" stroke-width="2" opacity=".25"/><path pathLength="400" d="' + q + '" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="400" style="animation:dr 7s linear infinite"/><circle r="5" fill="currentColor"><animateMotion dur="7s" repeatCount="indefinite" path="' + q + '"/></circle></svg>';
+  },
+
+  "Odyssey": function () {
+    return `<svg viewBox="0 0 300 190" aria-hidden="true">
+      <g fill="currentColor" opacity=".65"><circle cx="48" cy="45" r="1"/><circle cx="206" cy="42" r="1.5"/><circle cx="251" cy="142" r="1"/><circle cx="67" cy="158" r="1.5"/></g>
+      <g transform="rotate(-24 150 95)" fill="none" stroke="currentColor"><ellipse cx="150" cy="95" rx="115" ry="40" opacity=".4"/><ellipse cx="150" cy="95" rx="84" ry="28" opacity=".22"/></g>
+      <circle cx="150" cy="95" r="33" fill="#92c9ed"/><path d="M147 62a33 33 0 0 1 0 66q33-33 0-66" fill="#426785"/>
+      <circle cx="248" cy="44" r="8" fill="#e5dfce"/></svg>`;
   },
 
   "Dream Portals": function () {
