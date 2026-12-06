@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Logan — Websites &amp; digital products · Toronto</title>
-<meta name="description" content="Toronto-based website and digital product builder. Explore Logan’s business websites, interactive catalogues and independent apps.">
+<title>Logan — Digital products, websites &amp; experiments · Toronto</title>
+<meta name="description" content="Toronto-based independent builder. Explore business websites, interactive experiences, WebGL and data-driven products with project demos and source links.">
 <link rel="canonical" href="https://loganxaaryan-a11y.github.io/portfolio/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ctext x='28' y='45' font-family='Inter,system-ui,sans-serif' font-weight='800' font-size='36' fill='%23f1efe9' text-anchor='middle'%3EL%3C/text%3E%3Ccircle cx='46' cy='42' r='5' fill='%231effab'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -572,7 +572,7 @@ dialog::backdrop {
     row-gap: 22px;
   }
   .case-layout .case-visual { grid-column: 2; grid-row: 1 / span 2; }
-  .case-layout .fl { grid-column: 1; }
+  .case-layout .case-features { grid-column: 1; }
 }
 
 .modal-nav {
@@ -754,14 +754,62 @@ dialog::backdrop {
   :root:not([data-motion-opt-in]) .sb-star { opacity: 1; }
   :root:not([data-motion-opt-in]) .sb-bar { transform: scaleX(1); }
 }
+/* Showcase refresh: editorial hero, evidence-first cards and focused navigation */
+.skip-link { position:absolute; left:16px; top:8px; z-index:10; background:var(--ink); color:var(--bg); padding:10px 16px; border-radius:8px; transform:translateY(-150%); }
+.skip-link:focus { transform:none; }
+.hero-main { display:grid; grid-template-columns:minmax(0,1fr); gap:30px; align-items:end; }
+.folio-title { padding:clamp(42px,7vw,94px) 0 clamp(30px,5vw,58px); }
+.folio-title h1 { font-size:clamp(2.65rem,6.7vw,5.75rem); line-height:1.02; letter-spacing:-.065em; text-wrap:balance; }
+.folio-title h1 i { font-size:.94em; letter-spacing:-.06em; }
+.folio-title .eyebrow { display:flex; align-items:center; gap:9px; color:var(--mute); font-size:.72rem; font-weight:600; letter-spacing:.13em; margin:0 0 21px; }
+.hero-dot { display:inline-block; background:var(--ac); width:8px; height:8px; border-radius:50%; flex:none; }
+.folio-title .hero-description { max-width:57ch; font-size:clamp(1rem,1.6vw,1.18rem); line-height:1.6; margin:20px 0 24px; }
+.hero-button { display:inline-flex; align-items:center; gap:16px; border-radius:10px; background:var(--ac); color:var(--on); font-size:.9rem; font-weight:700; padding:13px 17px; text-decoration:none; }
+.hero-button:hover { filter:brightness(.92); }
+.hero-index { border-top:1px solid var(--line); display:grid; gap:0; }
+.hero-index > div { display:flex; align-items:baseline; gap:12px; padding:12px 0 15px; }
+.hero-index > div span { font-size:2.45rem; letter-spacing:-.06em; line-height:1; font-weight:800; font-variant-numeric:tabular-nums; }
+.hero-index small { color:var(--mute); font-size:.85rem; }
+.hero-index a { display:grid; grid-template-columns:28px 1fr auto; align-items:center; gap:8px; border-top:1px solid var(--line); padding:12px 0; font-size:.85rem; text-decoration:none; font-weight:600; }
+.hero-index a span:first-child { font-size:.7rem; color:var(--mute); font-variant-numeric:tabular-nums; }
+.hero-index a:hover { color:var(--ac); }
+@media(min-width:850px) { .hero-main { grid-template-columns:minmax(0,1fr) minmax(210px,250px); gap:40px; } }
+.view-controls { display:flex; gap:8px; flex-wrap:wrap; }
+.search-row { display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:16px 0 0; }
+.search-label { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; white-space:nowrap; }
+#project-search { flex:1 1 250px; min-width:0; max-width:480px; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:10px; font:inherit; font-size:.9rem; padding:10px 13px; }
+#project-search::placeholder { color:var(--mute); opacity:1; }
+#project-count,.section-note { color:var(--mute); font-size:.78rem; }
+.section-heading { align-items:baseline; flex-wrap:wrap; gap:8px 20px; }
+.empty-projects { padding:28px 0; color:var(--mute); }
+.empty-projects button { background:none; border:0; color:var(--ac); text-decoration:underline; cursor:pointer; }
+.feat { background:var(--card); color:var(--ink); border:1px solid var(--line); padding:12px 12px 20px; border-radius:18px; }
+.feat .project-status, .feat .card-cue { color:var(--mute); opacity:1; }
+.feat .k { color:var(--mute); opacity:1; }
+.feat .sc,.card .sc { aspect-ratio:16/10; }
+.preview-shot { display:block; width:100%; height:100%; object-fit:cover; object-position:center top; }
+.preview-label { position:absolute; left:10px; bottom:10px; background:rgba(8,10,12,.82); color:#fff; padding:4px 8px; border-radius:5px; font-size:.65rem; line-height:1.4; font-weight:600; letter-spacing:.025em; }
+.case-kicker { margin:0 0 12px; color:var(--mute); font-size:.75rem; text-transform:uppercase; font-weight:600; letter-spacing:.09em; }
+.case-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:20px; }
+.case-actions .vis { margin-top:0; border-radius:10px; padding:11px 16px; }
+.case-secondary { display:inline-flex; align-items:center; padding:10px 13px; border:1px solid var(--line); border-radius:10px; color:var(--ink); background:none; font:inherit; font-size:.85rem; font-weight:600; text-decoration:none; cursor:pointer; }
+.case-secondary:hover { border-color:var(--ac); color:var(--ac); }
+.case-feature-heading { font-size:.76rem; text-transform:uppercase; letter-spacing:.08em; margin:0 0 9px; color:var(--mute); font-weight:600; }
+.case-features { min-width:0; }
+.case-visual .sc { aspect-ratio:4/3; }
+.case-visual img { aspect-ratio:auto; }
+.case-visual figcaption { line-height:1.45; }
+.contact-copy { max-width:55ch; color:var(--mute); }
+@media(max-width:480px) { .folio-title h1 { font-size:clamp(2.5rem,10vw,3.6rem); } .hero-index { margin-top:0; } .hero-index > div { padding-top:12px; } .search-row { gap:8px; } .case-actions { gap:7px; } .section-note { display:none; } }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#work">Skip to projects</a>
 <div class="w">
 <header>
   <a class="nm" href="#top">Logan</a>
   <nav aria-label="Primary">
-    <a href="#work">Websites</a>
+    <a href="#work">Work</a>
     <a href="#products">Apps</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
@@ -771,33 +819,52 @@ dialog::backdrop {
 
 <main id="top">
   <div class="folio-title">
-    <h1>Websites <i>&amp;</i> apps.</h1>
-    <div class="folio-meta">
-      <p>Designed and built by Logan in Toronto.</p>
-      <div class="folio-actions">
-        <a class="folio-link primary" href="#contact">Start a project →</a>
-        <a class="folio-link" href="https://loganxaaryan-a11y.github.io/sauce-studio/" target="_blank" rel="noopener">Sauce Studio ↗</a>
+    <div class="hero-main">
+      <div>
+        <p class="eyebrow"><span class="hero-dot" aria-hidden="true"></span> INDEPENDENT BUILDER · TORONTO</p>
+        <h1>Useful products.<br><i>Curious experiments.</i></h1>
+        <p class="hero-description">I design and build websites, interactive experiences and data-driven tools — from real business workflows to experiments in sound, space and research.</p>
+        <div class="folio-actions">
+          <a class="hero-button" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+          <a class="folio-link" href="#contact">Get in touch →</a>
+          <a class="folio-link" href="https://github.com/loganxaaryan-a11y" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
       </div>
+      <aside class="hero-index" aria-label="Portfolio overview">
+        <div><span id="total-projects">18</span><small>Selected projects</small></div>
+        <a href="#work"><span>01</span> Business websites <span aria-hidden="true">↘</span></a>
+        <a href="#products"><span>02</span> Products &amp; experiments <span aria-hidden="true">↘</span></a>
+        <a href="https://loganxaaryan-a11y.github.io/sauce-studio/" target="_blank" rel="noopener"><span>03</span> Sauce Studio <span aria-hidden="true">↗</span></a>
+      </aside>
     </div>
   </div>
 
   <div class="filter-row">
     <div class="filter-pills" role="group" aria-label="Filter projects">
-      <button type="button" class="fp active" data-filter="all" aria-pressed="true">All <span class="cnt">17</span></button>
+      <button type="button" class="fp active" data-filter="all" aria-pressed="true">All <span class="cnt">18</span></button>
       <button type="button" class="fp" data-filter="client" aria-pressed="false">Client work <span class="cnt">7</span></button>
-      <button type="button" class="fp" data-filter="app" aria-pressed="false">Independent apps <span class="cnt">7</span></button>
+      <button type="button" class="fp" data-filter="app" aria-pressed="false">Independent projects <span class="cnt">8</span></button>
       <button type="button" class="fp" data-filter="concept" aria-pressed="false">Concepts <span class="cnt">3</span></button>
     </div>
-    <button type="button" class="motion-toggle" id="motion" aria-pressed="false">Pause motion</button>
+    <div class="view-controls">
+      <button type="button" class="motion-toggle" id="preview-mode" aria-pressed="false">Show illustrations</button>
+      <button type="button" class="motion-toggle" id="motion" aria-pressed="false">Pause motion</button>
+    </div>
   </div>
+  <div class="search-row">
+    <label class="search-label" for="project-search">Find a project</label>
+    <input id="project-search" type="search" placeholder="Search projects, features or technologies…" autocomplete="off">
+    <span id="project-count" role="status" aria-live="polite"></span>
+  </div>
+  <div id="empty-projects" class="empty-projects" hidden>No matching projects. Try another search or category. <button type="button" id="reset-projects">Clear filters</button></div>
 
   <section id="work">
-    <h2>Selected websites</h2>
+    <div class="section-heading"><h2>Selected websites</h2><span class="section-note">Business &amp; client experiences</span></div>
     <div class="feats" id="feats"></div>
   </section>
 
   <section id="products">
-    <h2>Independent projects</h2>
+    <div class="section-heading"><h2>Independent projects</h2><span class="section-note">Products, research &amp; experiments</span></div>
     <div class="grid" id="prod"></div>
   </section>
 
@@ -809,20 +876,24 @@ dialog::backdrop {
   <section class="about" id="about">
     <h2>About Logan</h2>
     <div>
-      <p>I’m a Toronto designer with a background in retail and marketing. I build websites for businesses through Sauce Studio, and make independent apps for music, film and play.</p>
+      <p>I’m an independent designer and builder in Toronto with a background in retail and marketing. Through Sauce Studio I turn business needs into practical websites and customer workflows. My independent work explores interactive graphics, audio, product discovery, data and research. This portfolio brings both sides together.</p>
       <ul class="capabilities" aria-label="Capabilities">
         <li>Business websites</li>
         <li>Interactive catalogues</li>
         <li>WhatsApp ordering &amp; quotes</li>
         <li>Independent web apps</li>
-        <li>Mobile-first performance</li>
+        <li>Mobile-first interfaces</li>
+        <li>Web Audio &amp; WebGL</li>
+        <li>Data-driven tools</li>
+        <li>Interactive experiments</li>
       </ul>
     </div>
   </section>
 </main>
 
 <footer id="contact">
-  <h2>Get in touch.</h2>
+  <h2>Have something worth building?</h2>
+  <p class="contact-copy">I’m interested in new projects, product collaborations and opportunities across design, technology and research.</p>
   <div class="ln">
     <a href="mailto:loganxaaryan@gmail.com">Email Logan</a>
     <a href="https://loganxaaryan-a11y.github.io/sauce-studio/" target="_blank" rel="noopener">Visit Sauce Studio</a>
@@ -1034,6 +1105,23 @@ var P = [
     "linkLabel": "Inspect the log"
   },
   {
+    "n": "Cageside Ledger",
+    "g": "p",
+    "kind": "UFC forecasting, backtests and timestamped prediction journals",
+    "u": "https://github.com/loganxaaryan-a11y/cageside-ledger",
+    "bg": "#121721",
+    "fg": "#b8caff",
+    "line": "Forecast. Freeze. Review.",
+    "d": "A sports research project that keeps UFC forecasts, historical backtests, frozen prediction journals and settled results in one dashboard. Its documented refresh procedure and preserved forecasts make it possible to review predictions against outcomes rather than rewriting them afterward.",
+    "f": [
+      "Inspect historical backtests alongside current forecasts.",
+      "Preserve prediction journals and compare them with settled results.",
+      "Review the documented model context and refresh procedure in the public repository."
+    ],
+    "status": "Independent research project",
+    "linkLabel": "View GitHub project"
+  },
+  {
     "n": "Little Cook Book",
     "g": "m",
     "kind": "A cookbook that adjusts to your table",
@@ -1149,8 +1237,36 @@ function E(s) {
 function slugify(name) {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
+var publicSourceRepos = {
+  "A Dot": "a-dot", "Odyssey": "odyssey", "Dream Portals": "dream-portals",
+  "A.S. Pool & Snooker Club": "a-s-pool-snooker-creative-v4",
+  "Shraddha Yoga Space": "Shraddhayogaspace", "Unique Ideas": "unique-ideas",
+  "Vantage": "vantage", "The Salon": "laymon-hair-salon"
+};
+var projectTech = {
+  "Dream Portals": "Web Audio · Sound synthesis · Ambient interface",
+  "Odyssey": "Three.js · WebGL · Raymarching",
+  "A Dot": "Interactive games · Session telemetry · Data export",
+  "Binge": "TMDB · AniList · TVmaze",
+  "Cageside Ledger": "Forecasting · Backtesting · Prediction journals",
+  "DIVERGE": "Market data · Paper trading · Research",
+  "Synthesize": "News discovery · Sector taxonomy",
+  "Stashbook": "Product discovery · Personal journal · Privacy",
+  "Badster Burgers": "Cart persistence · Ordering flow",
+  "Hari Handloom House": "Product catalogue · Bulk enquiries",
+  "The Tech Source Hub": "Product discovery · Repair enquiries",
+  "A.S. Pool & Snooker Club": "Location search · Maps · Multilingual UI",
+  "Little Cook Book": "Recipe scaling · Meal planning",
+  "Shraddha Yoga Space": "Class schedules · Memberships",
+  "Unique Ideas": "Catalogue filters · Custom enquiries",
+  "Vantage": "Fleet discovery · Quote builder",
+  "The Salon": "Service discovery · Appointment enquiries",
+  "Denyse Clara": "Editorial profile · Multilingual greetings"
+};
 P.forEach(function (p) {
   p.slug = slugify(p.n);
+  p.tech = projectTech[p.n] || "";
+  if (publicSourceRepos[p.n]) p.source = "https://github.com/loganxaaryan-a11y/" + publicSourceRepos[p.n];
   if (p.g === "p") p.cat = "app";
   else if (/concept/i.test(p.status)) p.cat = "concept";
   else p.cat = "client";
@@ -1158,6 +1274,9 @@ P.forEach(function (p) {
 
 var uid = 0;
 var S = {
+  "Cageside Ledger": function () {
+    return '<svg viewBox="0 0 320 240" aria-hidden="true"><rect width="320" height="240" fill="#121721"/><rect x="24" y="24" width="272" height="192" rx="12" fill="#1b2332" stroke="#414d67"/><g font-family="monospace" fill="#b8caff"><text x="42" y="52" font-size="10" letter-spacing="2">CAGESIDE / LEDGER</text><text x="42" y="81" font-size="15" font-weight="bold">Forecast journal</text></g><g font-family="monospace" font-size="9"><rect x="42" y="101" width="236" height="25" rx="5" fill="#29364b"/><text x="54" y="117" fill="#e8edfa">01  FORECAST</text><rect x="42" y="134" width="236" height="25" rx="5" fill="#29364b"/><text x="54" y="150" fill="#e8edfa">02  FREEZE</text><rect x="42" y="167" width="236" height="25" rx="5" fill="#29364b"/><text x="54" y="183" fill="#e8edfa">03  REVIEW</text><g fill="#b8caff"><circle cx="264" cy="113" r="3"/><circle cx="264" cy="146" r="3"/><circle cx="264" cy="179" r="3"/></g></g></svg>';
+  },
   "The Tech Source Hub": function () {
     var id = "hub-" + (++uid);
     var dots = "";
@@ -1441,11 +1560,25 @@ function scene(p) {
 function sty(p) { return "--pb:" + p.bg + ";--pf:" + p.fg; }
 
 var activeFilter = "all";
+var searchText = "";
+var illustrationsOnly = false;
+function matchesProject(p) {
+  var query = searchText.trim().toLowerCase();
+  var haystack = [p.n,p.kind,p.d,p.status,p.tech,p.f.join(" ")].join(" ").toLowerCase();
+  return (activeFilter === "all" || p.cat === activeFilter) &&
+    (!query || query.split(/\s+/).every(function (word) { return haystack.indexOf(word) !== -1; }));
+}
+function projectPreview(p) {
+  if (!illustrationsOnly && p.shots && p.shots.length) {
+    return '<div class="sc screenshot-preview" style="background:' + p.bg + '"><img class="preview-shot" src="' + E(p.shots[0]) + '" alt="" loading="lazy" decoding="async"><span class="preview-label" aria-hidden="true">Product screenshot</span></div>';
+  }
+  return scene(p).replace('</div>', '<span class="preview-label" aria-hidden="true">Illustration</span></div>');
+}
 
 function visibleIndices() {
   var list = [];
   for (var i = 0; i < P.length; i++) {
-    if (activeFilter === "all" || P[i].cat === activeFilter) list.push(i);
+    if (matchesProject(P[i])) list.push(i);
   }
   return list.length ? list : P.map(function (_, i) { return i; });
 }
@@ -1453,11 +1586,11 @@ function visibleIndices() {
 function box(id, g, sectionId) {
   var html = P.map(function (p, i) {
     if (p.g !== g) return "";
-    if (activeFilter !== "all" && p.cat !== activeFilter) return "";
+    if (!matchesProject(p)) return "";
     var cls = g === "f" ? "feat" : "card";
     var styleAttr = g === "f" ? ' style="' + sty(p) + '"' : "";
     return '<button class="' + cls + '" type="button" data-i="' + i + '"' + styleAttr + '>'
-      + scene(p)
+      + projectPreview(p)
       + '<div class="card-meta"><span class="project-status">' + E(p.status) + '</span><span class="card-cue" aria-hidden="true">Details ↗</span></div>'
       + '<h3>' + E(p.n) + '</h3>'
       + '<p class="k">' + E(p.kind) + '</p>'
@@ -1469,10 +1602,14 @@ function box(id, g, sectionId) {
 }
 
 function renderAll() {
+  if (sceneObserver) document.querySelectorAll("main .sc").forEach(function (el) { sceneObserver.unobserve(el); });
   box("feats", "f", "work");
   box("prod", "p", "products");
   box("more", "m", "more-work");
-  watchScenes(document);
+  var count = P.filter(matchesProject).length;
+  document.getElementById("project-count").textContent = count + " of " + P.length + " projects";
+  document.getElementById("empty-projects").hidden = count !== 0;
+  watchScenes(document.querySelector("main"));
 }
 
 var R = document.documentElement;
@@ -1497,6 +1634,7 @@ function syncSvgMotion(el) {
 
 function watchScenes(root) {
   root.querySelectorAll(".sc").forEach(function (el) {
+    syncSvgMotion(el);
     if (sceneObserver) sceneObserver.observe(el);
     else {
       el.classList.add("is-visible");
@@ -1507,17 +1645,42 @@ function watchScenes(root) {
 renderAll();
 
 var filterPills = document.querySelectorAll(".fp");
+var searchInput = document.getElementById("project-search");
+document.getElementById("total-projects").textContent = P.length;
+function selectFilter(filter) {
+  activeFilter = filter;
+  filterPills.forEach(function (b) {
+    var on = b.getAttribute("data-filter") === filter;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-pressed", String(on));
+  });
+  renderAll();
+}
 filterPills.forEach(function (btn) {
-  btn.addEventListener("click", function () {
-    activeFilter = btn.getAttribute("data-filter") || "all";
-    filterPills.forEach(function (b) {
-      var on = b === btn;
-      b.classList.toggle("active", on);
-      b.setAttribute("aria-pressed", String(on));
-    });
-    renderAll();
+  var filter = btn.getAttribute("data-filter");
+  btn.querySelector(".cnt").textContent = P.filter(function (p) { return filter === "all" || p.cat === filter; }).length;
+  btn.addEventListener("click", function () { selectFilter(filter); });
+});
+searchInput.addEventListener("input", function () {
+  searchText = searchInput.value;
+  renderAll();
+});
+document.getElementById("reset-projects").onclick = function () {
+  searchText = ""; searchInput.value = ""; selectFilter("all"); searchInput.focus();
+};
+document.querySelectorAll('a[href="#work"],a[href="#products"]').forEach(function (a) {
+  a.addEventListener("click", function () {
+    var target = document.querySelector(a.getAttribute("href"));
+    if (target.hidden) { searchText = ""; searchInput.value = ""; selectFilter("all"); }
   });
 });
+var previewButton = document.getElementById("preview-mode");
+previewButton.onclick = function () {
+  illustrationsOnly = !illustrationsOnly;
+  previewButton.setAttribute("aria-pressed", String(illustrationsOnly));
+  previewButton.textContent = illustrationsOnly ? "Show screenshots" : "Show illustrations";
+  renderAll();
+};
 
 /* Modal & Shareable Project Hash */
 var dl = document.getElementById("dlg");
@@ -1581,11 +1744,14 @@ function openProject(i, opts) {
     + '</div>'
     + '<div class="case-layout">'
     + '<div class="case-copy">'
+    + '<p class="case-kicker">' + E(p.tech) + '</p>'
     + '<p class="d">' + E(p.d) + '</p>'
-    + '<a class="vis" href="' + E(p.u) + '" target="_blank" rel="noopener">' + E(p.linkLabel) + ' <span aria-hidden="true">↗︎</span></a>'
+    + '<div class="case-actions"><a class="vis" href="' + E(p.u) + '" target="_blank" rel="noopener">' + E(p.linkLabel) + ' <span aria-hidden="true">↗︎</span></a>'
+    + (p.source ? '<a class="case-secondary" href="' + E(p.source) + '" target="_blank" rel="noopener">Source code ↗</a>' : '')
+    + '<button class="case-secondary" id="share-project" type="button">Copy link</button><span id="share-status" role="status" class="section-note"></span></div>'
     + '</div>'
     + visual
-    + '<ul class="fl" aria-label="Project features">' + details + '</ul>'
+    + '<div class="case-features"><h3 class="case-feature-heading">What it does</h3><ul class="fl" aria-label="Project features">' + details + '</ul></div>'
     + '</div>'
     + '<div class="modal-nav" aria-label="Browse projects">'
     + '<button class="modal-step prev" type="button" data-step="' + adj.prev + '"><small>← Previous</small><span>' + E(prev.n) + '</span></button>'
@@ -1593,7 +1759,15 @@ function openProject(i, opts) {
     + '</div>';
 
   document.getElementById("cl").onclick = function () { dl.close(); };
+  document.getElementById("share-project").onclick = function () {
+    var shareUrl = location.origin + location.pathname + location.search + "#project=" + p.slug;
+    var status = document.getElementById("share-status");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(shareUrl).then(function () { status.textContent = "Link copied"; }, function () { window.prompt("Copy this project link", shareUrl); });
+    } else { window.prompt("Copy this project link", shareUrl); }
+  };
   if (!dl.open) dl.showModal();
+  document.getElementById("cl").focus({preventScroll:true});
   dl.scrollTop = 0;
   watchScenes(mc);
   if (!opts.skipHash) setProjectHash(p.slug);
@@ -1603,10 +1777,9 @@ dl.addEventListener("close", function () {
   unwatchModal();
   activeIndex = -1;
   if (location.hash.indexOf("#project=") === 0) setProjectHash("");
-  if (lastTrigger && typeof lastTrigger.focus === "function") {
-    lastTrigger.focus();
-    lastTrigger = null;
-  }
+  if (lastTrigger && lastTrigger.isConnected && typeof lastTrigger.focus === "function") lastTrigger.focus();
+  else if (typeof searchInput.focus === "function") searchInput.focus({preventScroll:true});
+  lastTrigger = null;
 });
 
 document.addEventListener("click", function (e) {
