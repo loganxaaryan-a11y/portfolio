@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Logan — Websites &amp; digital products · Toronto</title>
 <meta name="description" content="Toronto-based website and digital product builder. Explore Logan’s business websites, interactive catalogues and independent apps.">
 <link rel="canonical" href="https://loganxaaryan-a11y.github.io/portfolio/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ctext x='28' y='45' font-family='Inter,system-ui,sans-serif' font-weight='800' font-size='36' fill='%23f1efe9' text-anchor='middle'%3EL%3C/text%3E%3Ccircle cx='46' cy='42' r='5' fill='%231effab'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ctext x='28' y='45' font-family='Inter,system-ui,sans-serif' font-weight='800' font-size='36' fill='%23f1efe9' text-anchor='middle'%3EL%3C/text%3E%3Ccircle cx='46' cy='42' r='5' fill='%23ff512d'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Logan — Websites &amp; digital products · Toronto">
 <meta property="og:description" content="Toronto-based website and digital product builder. Explore Logan's business websites, interactive catalogues and independent apps.">
@@ -28,7 +28,7 @@ try {
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root {
   --bg: #0a0a0a;
@@ -79,158 +79,6 @@ button { font: inherit; color: inherit; }
   padding: 0 clamp(18px, 4vw, 40px);
 }
 
-/* Header & Masthead */
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  padding: 20px 0;
-  flex-wrap: wrap;
-  border-bottom: 1px solid var(--line);
-}
-.nm {
-  font-weight: 800;
-  font-size: 1.2rem;
-  letter-spacing: -.02em;
-  text-decoration: none;
-}
-nav {
-  display: flex;
-  gap: 8px 22px;
-  align-items: center;
-  flex-wrap: wrap;
-}
-nav a {
-  text-decoration: none;
-  font-weight: 600;
-  color: var(--mute);
-  transition: color .18s ease;
-}
-nav a:hover { color: var(--ink); }
-.tg {
-  background: none;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 6px 14px;
-  font-size: .86rem;
-  font-weight: 600;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  transition: border-color .18s ease, background .18s ease;
-}
-.tg:hover {
-  border-color: var(--ink);
-  background: var(--card);
-}
-
-.folio-title {
-  padding: clamp(32px, 5vw, 60px) 0 clamp(22px, 3vw, 36px);
-}
-.folio-title h1 {
-  font-weight: 800;
-  font-size: clamp(2.9rem, 7.6vw, 5.8rem);
-  line-height: 1.02;
-  letter-spacing: -.06em;
-  margin: 0;
-}
-.folio-title i {
-  font-family: Georgia, serif;
-  font-weight: 400;
-  color: var(--ac);
-}
-.folio-title p {
-  margin: 12px 0 0;
-  color: var(--mute);
-  font-size: clamp(.98rem, 1.8vw, 1.08rem);
-}
-.folio-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
-  margin-top: 12px;
-}
-.folio-meta p { margin: 0; }
-.folio-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 18px;
-}
-.folio-link {
-  font-size: .9rem;
-  font-weight: 600;
-  text-decoration: none;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 3px;
-  transition: color .18s ease, border-color .18s ease;
-}
-.folio-link:hover { color: var(--ac); border-color: var(--ac); }
-.folio-link.primary { color: var(--ac); border-color: var(--ac); }
-
-/* Filter Bar */
-.filter-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-  padding: 16px 0 0;
-  border-top: 1px solid var(--line);
-}
-.filter-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.fp {
-  background: none;
-  color: var(--mute);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 7px 14px;
-  font-size: .82rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background .18s ease, color .18s ease, border-color .18s ease;
-}
-.fp:hover { color: var(--ink); border-color: var(--ink); }
-.fp.active {
-  background: var(--ink);
-  color: var(--bg);
-  border-color: var(--ink);
-}
-.fp .cnt {
-  opacity: .68;
-  font-weight: 400;
-  margin-left: 4px;
-}
-
-/* Sections */
-section { padding: clamp(28px, 6vw, 68px) 0; }
-section[hidden] { display: none; }
-main > section, footer { border-top: 1px solid var(--line); }
-#work { padding-top: 24px; border-top: 0; }
-
-h2 {
-  font-weight: 800;
-  font-size: clamp(1.4rem, 3.1vw, 2.15rem);
-  letter-spacing: -.03em;
-  line-height: 1.08;
-  margin: 0 0 22px;
-}
-.section-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  margin-bottom: 20px;
-}
-.section-heading h2 { margin: 0; }
 .motion-toggle {
   background: none;
   color: var(--mute);
@@ -247,112 +95,6 @@ h2 {
 .motion-toggle:hover {
   color: var(--ink);
   border-color: var(--ink);
-}
-
-/* Project Grids & Cards */
-.feats {
-  display: grid;
-  gap: 20px;
-}
-@media (min-width: 760px) {
-  .feats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-.grid {
-  display: grid;
-  gap: 26px 20px;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-}
-
-.feat, .card {
-  all: unset;
-  box-sizing: border-box;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  transition: transform .22s ease;
-}
-.feat {
-  gap: 12px;
-  background: var(--pb);
-  color: var(--pf);
-  border-radius: 22px;
-  padding: 16px 16px 22px;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07);
-}
-.card { gap: 10px; }
-
-.feat:hover, .card:hover { transform: translateY(-4px); }
-.feat:focus-visible { outline: 3px solid var(--ac); outline-offset: 3px; }
-.card:focus-visible { outline: 3px solid var(--ac); outline-offset: 6px; border-radius: 16px; }
-
-.card-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin: 4px 2px 0;
-}
-.feat .card-meta { margin: 4px 6px 0; }
-
-.project-status {
-  font-size: .68rem;
-  line-height: 1.4;
-  letter-spacing: .07em;
-  text-transform: uppercase;
-  font-weight: 600;
-  color: var(--mute);
-}
-.feat .project-status { color: inherit; opacity: .76; }
-
-.card-cue {
-  font-size: .74rem;
-  font-weight: 600;
-  color: var(--mute);
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  opacity: .72;
-  transition: opacity .2s ease, transform .2s ease, color .2s ease;
-}
-.feat .card-cue { color: inherit; opacity: .68; }
-.feat:hover .card-cue,
-.feat:focus-visible .card-cue {
-  opacity: 1;
-  transform: translate(2px, -2px);
-}
-.card:hover .card-cue,
-.card:focus-visible .card-cue {
-  opacity: 1;
-  color: var(--ac);
-  transform: translate(2px, -2px);
-}
-
-.feat h3 {
-  margin: 0 6px;
-  font-size: clamp(1.35rem, 2.2vw, 1.65rem);
-  font-weight: 800;
-  letter-spacing: -.025em;
-  line-height: 1.08;
-}
-.card h3 {
-  margin: 0 2px;
-  font-size: 1.22rem;
-  font-weight: 800;
-  letter-spacing: -.015em;
-  line-height: 1.15;
-}
-.feat .k, .card .k {
-  margin: 0 6px;
-  font-size: .92rem;
-  line-height: 1.44;
-  text-wrap: pretty;
-  opacity: .8;
-}
-.card .k {
-  margin: 0 2px;
-  color: var(--mute);
-  opacity: 1;
 }
 
 /* Illustrated Scenes */
@@ -780,61 +522,39 @@ dialog::backdrop {
   :root:not([data-motion-opt-in]) .ody-beacon, :root:not([data-motion-opt-in]) .dream-rain, :root:not([data-motion-opt-in]) .dream-wave, :root:not([data-motion-opt-in]) .dot-route, :root:not([data-motion-opt-in]) .wane-sweep { animation:none!important; }
 }
 </style>
+<link rel="stylesheet" href="gallery.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Logan", "jobTitle": "Designer and developer", "sameAs": ["https://github.com/loganxaaryan-a11y", "https://x.com/loganxbtc"]}}</script>
 </head>
 <body>
 <div class="w">
-<header>
-  <a class="nm" href="#top">Logan</a>
+<header id="top">
+  <a class="nm" href="#top"><svg viewBox="0 0 40 40" width="35" height="35" aria-hidden="true"><g stroke="currentColor" stroke-width="6"><path transform="rotate(0 20 20)" d="M20 1v38"/><path transform="rotate(30 20 20)" d="M20 1v38"/><path transform="rotate(60 20 20)" d="M20 1v38"/><path transform="rotate(90 20 20)" d="M20 1v38"/><path transform="rotate(120 20 20)" d="M20 1v38"/><path transform="rotate(150 20 20)" d="M20 1v38"/></g></svg>Logan</a>
   <nav aria-label="Primary">
-    <a href="#work">Websites</a>
-    <a href="#products">Apps</a>
+    <a href="#work" class="jump">Work</a>
     <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-    <button class="tg" id="th" type="button" aria-label="Switch to light theme">Light</button>
+    <a href="https://loganxaaryan-a11y.github.io/sauce-studio/" class="studio">Sauce Studio</a>
   </nav>
+  <div class="end"><button class="tg" id="th" type="button" aria-label="Change theme"></button><a class="touch" href="#contact">Get in touch</a></div>
 </header>
-
-<main id="top">
+<main>
   <div class="folio-title">
-    <h1>Websites <i>&amp;</i> apps.</h1>
-    <div class="folio-meta">
-      <p>Designed and built by Logan in Toronto.</p>
-      <div class="folio-actions">
-        <a class="folio-link primary" href="#contact">Start a project →</a>
-        <a class="folio-link" href="https://loganxaaryan-a11y.github.io/sauce-studio/" target="_blank" rel="noopener">Sauce Studio ↗</a>
-      </div>
+    <h1>Selected work<span>.</span></h1>
+    <p>I’m Logan, a designer and developer in Toronto. I build websites for businesses and make my own apps.</p>
+  </div>
+  <div class="filter-row" id="work">
+    <div class="filter-pills" role="group" aria-label="Filter projects"><button type="button" class="fp active" data-filter="all" aria-pressed="true">All <span class="cnt"></span></button><button type="button" class="fp" data-filter="app" aria-pressed="false">Apps <span class="cnt"></span></button><button type="button" class="fp" data-filter="client" aria-pressed="false">Websites <span class="cnt"></span></button><button type="button" class="fp" data-filter="concept" aria-pressed="false">Concepts <span class="cnt"></span></button></div>
+    <div class="modes" role="group" aria-label="View">
+      <button id="gridView" aria-label="Grid view" aria-pressed="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M0 0h8v8H0zM10 0h8v8h-8zM0 10h8v8H0zM10 10h8v8h-8z"/></svg></button>
+      <button id="listView" aria-label="List view" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="2"><path d="M0 3h18M0 9h18M0 15h18"/></svg></button>
     </div>
   </div>
-
-  <div class="filter-row">
-    <div class="filter-pills" role="group" aria-label="Filter projects">
-      <button type="button" class="fp active" data-filter="all" aria-pressed="true">All <span class="cnt">18</span></button>
-      <button type="button" class="fp" data-filter="client" aria-pressed="false">Client work <span class="cnt">7</span></button>
-      <button type="button" class="fp" data-filter="app" aria-pressed="false">Independent apps <span class="cnt">8</span></button>
-      <button type="button" class="fp" data-filter="concept" aria-pressed="false">Concepts <span class="cnt">3</span></button>
-    </div>
-    <button type="button" class="motion-toggle" id="motion" aria-pressed="false">Pause motion</button>
-  </div>
-
-  <section id="work">
-    <h2>Selected websites</h2>
-    <div class="feats" id="feats"></div>
-  </section>
-
-  <section id="products">
-    <h2>Independent projects</h2>
-    <div class="grid" id="prod"></div>
-  </section>
-
-  <section id="more-work">
-    <h2>More websites</h2>
-    <div class="grid" id="more"></div>
-  </section>
-
+  <section aria-label="Portfolio"><div id="gallery" class="gallery"></div></section>
+  <button type="button" class="motion-toggle" id="motion">Pause motion</button>
+  <noscript><p>Explore my projects</p><p><a href="https://cageside-ledger.vercel.app/">Cageside Ledger</a></p><p><a href="https://loganxaaryan-a11y.github.io/dream-portals/">Dream Portals</a></p><p><a href="https://littlecookbook.food/">Little Cookbook</a></p><p><a href="https://argon-research-terminal-preview.vercel.app/">TARO</a></p><p><a href="https://wane.monster/">WANE</a></p><p><a href="https://loganxaaryan-a11y.github.io/odyssey/">Odyssey</a></p><p><a href="https://harihandloomhouse.in">Hari Handloom House</a></p><p><a href="https://shraddhayoga.space">Shraddha Yoga Space</a></p><p><a href="https://badsterburgers.in">Badster Burgers</a></p><p><a href="https://loganxaaryan-a11y.github.io/a-s-pool-snooker-creative-v4/">A.S. Pool & Snooker Club</a></p><p><a href="https://denyseclaracares.ca">Denyse Clara</a></p><p><a href="https://loganxaaryan-a11y.github.io/unique-ideas/">Unique Ideas</a></p><p><a href="https://binge-logan-d475.vercel.app">Binge</a></p><p><a href="https://stashbook.xyz/">Stashbook</a></p><p><a href="https://loganxaaryan-a11y.github.io/a-dot/">A Dot</a></p><p><a href="https://curatednewslawl.grok.me">Synthesize</a></p><p><a href="https://diverge.grok.me">DIVERGE</a></p><p><a href="https://loganxaaryan-a11y.github.io/vantage/">Vantage</a></p><p><a href="https://loganxaaryan-a11y.github.io/laymon-hair-salon/">The Salon</a></p><p><a href="https://tech-source-hub-reference.vercel.app/#phones">The Tech Source Hub</a></p></noscript>
   <section class="about" id="about">
     <h2>About Logan</h2>
     <div>
-      <p>I’m a Toronto designer with a background in retail and marketing. I build websites for businesses through Sauce Studio, and make independent apps exploring music, film, play, space and market research.</p>
+      <p>I’m a Toronto designer with a background in retail and marketing. I build websites for businesses through Sauce Studio, and make independent apps for sleep, sports, space and market research.</p>
       <ul class="capabilities" aria-label="Capabilities">
         <li>Business websites</li>
         <li>Interactive catalogues</li>
@@ -849,9 +569,9 @@ dialog::backdrop {
 <footer id="contact">
   <h2>Get in touch.</h2>
   <div class="ln">
-    <a href="mailto:loganxaaryan@gmail.com">Email Logan</a>
+    <a href="mailto:loganxaaryan@gmail.com">loganxaaryan@gmail.com</a>
     <a href="https://loganxaaryan-a11y.github.io/sauce-studio/" target="_blank" rel="noopener">Visit Sauce Studio</a>
-    <a href="https://github.com/loganxaaryan-a11y" target="_blank" rel="noopener">See the code on GitHub</a>
+    <a href="https://github.com/loganxaaryan-a11y" target="_blank" rel="noopener">GitHub</a>
     <a href="https://x.com/loganxbtc" target="_blank" rel="noopener">Message me on X</a>
   </div>
 </footer>
@@ -862,9 +582,43 @@ dialog::backdrop {
 <script>
 var P = [
   {
-    "n": "Little Cook Book",
+    "n": "Cageside Ledger",
+    "g": "p",
+    "kind": "UFC analytics",
+    "u": "https://cageside-ledger.vercel.app/",
+    "bg": "#e31711",
+    "fg": "#fff",
+    "line": "Fight by fight",
+    "d": "Who did the model pick before the fight? Cageside freezes its forecasts so you can go back after the final bell and compare the call with the result.",
+    "f": [
+      "Compare each matchup with the market’s implied probabilities.",
+      "Spot fights where a short record makes the estimate less reliable.",
+      "Open the journal to see what was recorded before the event."
+    ],
+    "status": "Sports analytics",
+    "linkLabel": "Explore the fight card"
+  },
+  {
+    "n": "Dream Portals",
+    "g": "p",
+    "kind": "Sleep audio",
+    "u": "https://loganxaaryan-a11y.github.io/dream-portals/",
+    "bg": "#101733",
+    "fg": "#b9c4ff",
+    "line": "Tap a destination and close your eyes",
+    "d": "Take a night bus over the clouds or listen to a story in a rainlit attic. Dream Portals pairs narration with soundscapes you can adjust as you fall asleep.",
+    "f": [
+      "Choose from ten journeys and twenty guided listens.",
+      "Set the voice and background levels separately or play just the ambience.",
+      "Save a favourite mix and let the sleep timer fade it out."
+    ],
+    "status": "Independent product",
+    "linkLabel": "Choose a destination"
+  },
+  {
+    "n": "Little Cookbook",
     "g": "f",
-    "kind": "A cookbook that adjusts to your table",
+    "kind": "Interactive recipes",
     "u": "https://littlecookbook.food/",
     "bg": "#fbf2dc",
     "fg": "#873e29",
@@ -879,9 +633,64 @@ var P = [
     "linkLabel": "Open the kitchen"
   },
   {
+    "n": "TARO",
+    "g": "p",
+    "kind": "Research workspace",
+    "u": "https://argon-research-terminal-preview.vercel.app/",
+    "bg": "#d2e3fb",
+    "fg": "#09254a",
+    "line": "Follow the evidence",
+    "d": "A research desk for revisiting a market idea. Open a company dossier, trace the sources that led to a hypothesis, then check what happened next. This public preview uses a dated snapshot.",
+    "f": [
+      "Browse research by ticker and date.",
+      "Follow links between companies, events and hypotheses.",
+      "Check the age of a source before using it."
+    ],
+    "status": "Research preview",
+    "linkLabel": "Browse the snapshot"
+  },
+  {
+    "n": "WANE",
+    "g": "p",
+    "kind": "Market intelligence",
+    "u": "https://wane.monster/",
+    "bg": "#080c13",
+    "fg": "#80f2cc",
+    "line": "Read the market beneath the price",
+    "d": "A market dashboard that puts price action alongside large wallet positions and options activity. A separate paper record keeps the simulated results visible.",
+    "f": [
+      "Explore market intelligence and positioning across assets.",
+      "Study price action, liquidity and market structure.",
+      "Track paper-trading hypotheses and review research signals."
+    ],
+    "status": "Independent research product",
+    "linkLabel": "Explore WANE"
+  },
+  {
+    "n": "Odyssey",
+    "g": "p",
+    "kind": "3D observatory",
+    "u": "https://loganxaaryan-a11y.github.io/odyssey/",
+    "bg": "#02040a",
+    "fg": "#e3b567",
+    "line": "From an ant to the observable universe",
+    "d": "A Three.js observatory with a 1:1 Earth–Moon flight, a live Solar System model, and a raymarched Sagittarius A* black hole.",
+    "f": [
+      "Land on the Moon, Mars, Europa, or Titan, or take the Grand Tour of planetary flybys.",
+      "Zoom through 20 levels of scale, from an ant to the observable universe.",
+      "Check Tonight’s Real Sky almanac, switch to red-light night mode, or jump straight into Telescope Live."
+    ],
+    "status": "Independent product",
+    "shots": [
+      "assets/odyssey.webp"
+    ],
+    "shotCaption": "Actual WebGL app · Crescent Earth & night cities at 1:1 scale",
+    "linkLabel": "Explore Odyssey"
+  },
+  {
     "n": "Hari Handloom House",
     "g": "f",
-    "kind": "Wholesale textiles, down to the size and finish",
+    "kind": "Wholesale catalogue",
     "u": "https://harihandloomhouse.in",
     "bg": "#192e39",
     "fg": "#f1e6d3",
@@ -893,14 +702,16 @@ var P = [
       "Include quantities, preferred sizes and delivery city in a bulk enquiry."
     ],
     "status": "Client website",
-    "shots": ["assets/hari.webp"],
+    "shots": [
+      "assets/hari.webp"
+    ],
     "shotCaption": "Actual website · Homepage",
     "linkLabel": "Explore the collections"
   },
   {
     "n": "Shraddha Yoga Space",
     "g": "f",
-    "kind": "Seven class times and a first visit",
+    "kind": "Yoga studio",
     "u": "https://shraddhayoga.space",
     "bg": "#dfe8d8",
     "fg": "#2d3b2a",
@@ -912,14 +723,16 @@ var P = [
       "See the studio and read what to expect before the first session."
     ],
     "status": "Client website",
-    "shots": ["assets/yoga.webp"],
+    "shots": [
+      "assets/yoga.webp"
+    ],
     "shotCaption": "Actual website · Studio homepage",
     "linkLabel": "Explore classes"
   },
   {
     "n": "Badster Burgers",
     "g": "f",
-    "kind": "A late-night menu with a cart that remembers",
+    "kind": "Restaurant menu",
     "u": "https://badsterburgers.in",
     "bg": "#07090c",
     "fg": "#ffb800",
@@ -930,32 +743,76 @@ var P = [
       "Leave and return to the same draft cart on your device.",
       "Review the WhatsApp order text. Sending is pending the restaurant’s number."
     ],
-    "status": "Client website",
-    "shots": ["assets/badster.webp"],
+    "status": "Client preview",
+    "shots": [
+      "assets/badster.webp"
+    ],
     "shotCaption": "Actual website · Menu and ordering homepage",
     "linkLabel": "Build a combo"
   },
   {
-    "n": "Stashbook",
-    "g": "p",
-    "kind": "A personal tasting journal for craft flower",
-    "u": "https://stashbook.xyz/",
-    "bg": "#17251b",
-    "fg": "#d6e7c3",
-    "line": "A journal of your own taste",
-    "d": "A product catalogue built from retail experience. A saved flower is something to try. A journal entry records what a particular batch was actually like.",
+    "n": "A.S. Pool & Snooker Club",
+    "g": "m",
+    "kind": "Club directory",
+    "u": "https://loganxaaryan-a11y.github.io/a-s-pool-snooker-creative-v4/",
+    "bg": "#062b27",
+    "fg": "#e5f5c0",
+    "line": "One break. 13 clubs.",
+    "d": "An animated break opens the club directory. Pick a pin and the map follows the selected club. On a phone, the shortest route through the site is straight to directions. This was the fourth design direction I developed for the club.",
     "f": [
-      "Explore products by brand and inspect terpene details.",
-      "Keep a photo, rating and batch notes together.",
-      "Usage reports exclude journal content and honour the browser’s privacy signal."
+      "Filter by city or search a neighbourhood.",
+      "Use your location to find nearby clubs, or choose from the list.",
+      "Switch between English and Gujarati and browse the rules of five games."
     ],
-    "status": "Independent product · Beta",
-    "linkLabel": "Explore Stashbook"
+    "status": "Client project",
+    "shots": [
+      "assets/snooker.webp"
+    ],
+    "shotCaption": "Actual website · Animated club introduction",
+    "linkLabel": "Find a club"
+  },
+  {
+    "n": "Denyse Clara",
+    "g": "m",
+    "kind": "Personal website",
+    "u": "https://denyseclaracares.ca",
+    "bg": "#4b2536",
+    "fg": "#f6e8ee",
+    "line": "Rooted in community",
+    "d": "Seven greetings introduce Denyse’s site. The profile then traces the connection between frontline social service, workplace advocacy and a seat at the governance table.",
+    "f": [
+      "Each greeting identifies its language or community.",
+      "Leadership roles sit alongside the issues Denyse works on.",
+      "Direct contact routes for professional and community enquiries."
+    ],
+    "status": "Client website",
+    "linkLabel": "Read the profile"
+  },
+  {
+    "n": "Unique Ideas",
+    "g": "m",
+    "kind": "Custom gifts",
+    "u": "https://loganxaaryan-a11y.github.io/unique-ideas/",
+    "bg": "#faf7f1",
+    "fg": "#5a3b12",
+    "line": "Made by hand. Made for you.",
+    "d": "A photo clock and a resin initial ask different things of their maker. The catalogue lets a buyer start with a finished piece, then describe the occasion, personalisation and date in one enquiry.",
+    "f": [
+      "Filter the collection by the kind of gift.",
+      "See which designs are finished pieces and which are concepts.",
+      "Review the request before opening WhatsApp to discuss it with the maker."
+    ],
+    "status": "Client website · Domain pending",
+    "shots": [
+      "assets/unique-ideas.webp"
+    ],
+    "shotCaption": "Actual website · Handcrafted resin & gift catalogue",
+    "linkLabel": "Browse the pieces"
   },
   {
     "n": "Binge",
     "g": "p",
-    "kind": "One watchlist across film, TV and anime",
+    "kind": "Film & TV discovery",
     "u": "https://binge-logan-d475.vercel.app",
     "bg": "#000000",
     "fg": "#ffffff",
@@ -970,9 +827,26 @@ var P = [
     "linkLabel": "Find something to watch"
   },
   {
+    "n": "Stashbook",
+    "g": "p",
+    "kind": "Tasting journal",
+    "u": "https://stashbook.xyz/",
+    "bg": "#17251b",
+    "fg": "#d6e7c3",
+    "line": "A journal of your own taste",
+    "d": "A product catalogue built from retail experience. A saved flower is something to try. A journal entry records what a particular batch was actually like.",
+    "f": [
+      "Explore products by brand and inspect terpene details.",
+      "Keep a photo, rating and batch notes together.",
+      "Usage reports exclude journal content and honour the browser’s privacy signal."
+    ],
+    "status": "Independent product · Beta",
+    "linkLabel": "Explore Stashbook"
+  },
+  {
     "n": "A Dot",
     "g": "p",
-    "kind": "Eight games that remember how you played",
+    "kind": "Interactive game",
     "u": "https://loganxaaryan-a11y.github.io/a-dot/",
     "bg": "#fafaf7",
     "fg": "#111111",
@@ -987,47 +861,9 @@ var P = [
     "linkLabel": "Play a run"
   },
   {
-    "n": "Odyssey",
-    "g": "p",
-    "kind": "1:1 Earth–Moon, Solar System & Cosmic Scale observatory",
-    "u": "https://loganxaaryan-a11y.github.io/odyssey/",
-    "bg": "#02040a",
-    "fg": "#e3b567",
-    "line": "From an ant to the observable universe",
-    "d": "A Three.js observatory with a 1:1 Earth–Moon flight, a live Solar System model, and a raymarched Sagittarius A* black hole.",
-    "f": [
-      "Land on the Moon, Mars, Europa, or Titan, or take the Grand Tour of planetary flybys.",
-      "Zoom through 20 levels of scale, from an ant to the observable universe.",
-      "Check Tonight’s Real Sky almanac, switch to red-light night mode, or jump straight into Telescope Live."
-    ],
-    "status": "Independent product",
-    "shots": ["assets/odyssey.webp"],
-    "shotCaption": "Actual WebGL app · Crescent Earth & night cities at 1:1 scale",
-    "linkLabel": "Explore Odyssey"
-  },
-  {
-    "n": "Dream Portals",
-    "g": "p",
-    "kind": "Ten places to listen in the dark",
-    "u": "https://loganxaaryan-a11y.github.io/dream-portals/",
-    "bg": "#000000",
-    "fg": "#b9c4ff",
-    "line": "Tap a destination and close your eyes",
-    "d": "A lighthouse has distant surf. A train has rain on the roof and a rhythm underfoot. Each destination has its own synthesised soundscape, built with Web Audio and gradually faded to silence.",
-    "f": [
-      "Switch between a black sleep screen and ambient light.",
-      "Adjust brightness and gentle motion independently.",
-      "Extend a journey with a three-minute body unwind or five-minute mind shuffle."
-    ],
-    "status": "Independent product",
-    "shots": ["assets/dream-portals.webp"],
-    "shotCaption": "Actual app · Bedtime soundscape destinations",
-    "linkLabel": "Choose a destination"
-  },
-  {
     "n": "Synthesize",
     "g": "p",
-    "kind": "A news desk organised by subject",
+    "kind": "News reader",
     "u": "https://curatednewslawl.grok.me",
     "bg": "#12110e",
     "fg": "#e8dfc9",
@@ -1044,7 +880,7 @@ var P = [
   {
     "n": "DIVERGE",
     "g": "p",
-    "kind": "A paper-trading log with a visible history",
+    "kind": "Paper trading",
     "u": "https://diverge.grok.me",
     "bg": "#090b0e",
     "fg": "#7cf5c8",
@@ -1059,98 +895,9 @@ var P = [
     "linkLabel": "Inspect the log"
   },
   {
-    "n": "WANE",
-    "g": "p",
-    "kind": "Market intelligence and smart-money positioning",
-    "u": "https://wane.monster/",
-    "bg": "#080c13",
-    "fg": "#80f2cc",
-    "line": "Read the market beneath the price",
-    "d": "An independent market research terminal for exploring market structure, positioning and directional hypotheses across crypto and equities. Built for research and paper-trading observation, not live execution or investment advice.",
-    "f": [
-      "Explore market intelligence and positioning across assets.",
-      "Study price action, liquidity and market structure.",
-      "Track paper-trading hypotheses and review research signals."
-    ],
-    "status": "Independent research product",
-    "linkLabel": "Explore WANE"
-  },
-  {
-    "n": "A.S. Pool & Snooker Club",
-    "g": "m",
-    "kind": "One break shot, 13 clubs, four cities",
-    "u": "https://loganxaaryan-a11y.github.io/a-s-pool-snooker-creative-v4/",
-    "bg": "#062b27",
-    "fg": "#e5f5c0",
-    "line": "One break. 13 clubs.",
-    "d": "An animated break opens the club directory. Pick a pin and the map follows the selected club. On a phone, the shortest route through the site is straight to directions. This was the fourth design direction I developed for the club.",
-    "f": [
-      "Filter by city or search a neighbourhood.",
-      "Use your location to find nearby clubs, or choose from the list.",
-      "Switch between English and Gujarati and browse the rules of five games."
-    ],
-    "status": "Client project",
-    "shots": ["assets/snooker.webp"],
-    "shotCaption": "Actual website · Animated club introduction",
-    "linkLabel": "Find a club"
-  },
-  {
-    "n": "Unique Ideas",
-    "g": "m",
-    "kind": "From a handmade piece to a custom brief",
-    "u": "https://loganxaaryan-a11y.github.io/unique-ideas/",
-    "bg": "#faf7f1",
-    "fg": "#5a3b12",
-    "line": "Made by hand. Made for you.",
-    "d": "A photo clock and a resin initial ask different things of their maker. The catalogue lets a buyer start with a finished piece, then describe the occasion, personalisation and date in one enquiry.",
-    "f": [
-      "Filter the collection by the kind of gift.",
-      "See which designs are finished pieces and which are concepts.",
-      "Review the request before opening WhatsApp to discuss it with the maker."
-    ],
-    "status": "Client website · Domain pending",
-    "shots": ["assets/unique-ideas.webp"],
-    "shotCaption": "Actual website · Handcrafted resin & gift catalogue",
-    "linkLabel": "Browse the pieces"
-  },
-  {
-    "n": "Denyse Clara",
-    "g": "m",
-    "kind": "An editorial profile for a community advocate",
-    "u": "https://denyseclaracares.ca",
-    "bg": "#4b2536",
-    "fg": "#f6e8ee",
-    "line": "Rooted in community",
-    "d": "Seven greetings introduce Denyse’s site. The profile then traces the connection between frontline social service, workplace advocacy and a seat at the governance table.",
-    "f": [
-      "Each greeting identifies its language or community.",
-      "Leadership roles sit alongside the issues Denyse works on.",
-      "Direct contact routes for professional and community enquiries."
-    ],
-    "status": "Client website",
-    "linkLabel": "Read the profile"
-  },
-  {
-    "n": "The Tech Source Hub",
-    "g": "m",
-    "kind": "A phone finder and a repair desk",
-    "u": "https://tech-source-hub-reference.vercel.app/#phones",
-    "bg": "#151620",
-    "fg": "#e4e2ef",
-    "line": "Find your next phone",
-    "d": "The Danforth shop has two different conversations at the counter. Phone buyers start with brand and budget. Repair customers start with their device and what went wrong. Each flow drafts its own WhatsApp enquiry.",
-    "f": [
-      "Pointer movement steers the opening particle scene.",
-      "Browse 13 accessories and open an item for a closer look.",
-      "Review the enquiry before handing it off to the shop."
-    ],
-    "status": "Website concept",
-    "linkLabel": "Try the phone finder"
-  },
-  {
     "n": "Vantage",
     "g": "m",
-    "kind": "A chauffeur quote built around the itinerary",
+    "kind": "Luxury transportation",
     "u": "https://loganxaaryan-a11y.github.io/vantage/",
     "bg": "#0e1a2b",
     "fg": "#e6c98a",
@@ -1162,14 +909,16 @@ var P = [
       "Carry the trip details into a WhatsApp quote request."
     ],
     "status": "Concept",
-    "shots": ["assets/vantage.webp"],
+    "shots": [
+      "assets/vantage.webp"
+    ],
     "shotCaption": "Actual website · Vancouver & Whistler chauffeur homepage",
     "linkLabel": "Explore the fleet"
   },
   {
     "n": "The Salon",
     "g": "m",
-    "kind": "A consultation-led hair studio",
+    "kind": "Hair studio",
     "u": "https://loganxaaryan-a11y.github.io/laymon-hair-salon/",
     "bg": "#f4f4f2",
     "fg": "#1b1b1b",
@@ -1182,6 +931,23 @@ var P = [
     ],
     "status": "Concept",
     "linkLabel": "Explore the studio"
+  },
+  {
+    "n": "The Tech Source Hub",
+    "g": "m",
+    "kind": "Electronics catalogue",
+    "u": "https://tech-source-hub-reference.vercel.app/#phones",
+    "bg": "#151620",
+    "fg": "#e4e2ef",
+    "line": "Find your next phone",
+    "d": "The Danforth shop has two different conversations at the counter. Phone buyers start with brand and budget. Repair customers start with their device and what went wrong. Each flow drafts its own WhatsApp enquiry.",
+    "f": [
+      "Pointer movement steers the opening particle scene.",
+      "Browse 13 accessories and open an item for a closer look.",
+      "Review the enquiry before handing it off to the shop."
+    ],
+    "status": "Website concept",
+    "linkLabel": "Try the phone finder"
   }
 ];
 
@@ -1192,7 +958,7 @@ function slugify(name) {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 P.forEach(function (p) {
-  p.slug = slugify(p.n);
+  p.slug = p.n === "Little Cookbook" ? "little-cook-book" : slugify(p.n);
   if (p.g === "p") p.cat = "app";
   else if (/concept/i.test(p.status)) p.cat = "concept";
   else p.cat = "client";
@@ -1341,7 +1107,7 @@ var S = {
     return '<svg viewBox="0 0 200 150" aria-hidden="true"><path d="M20 118C70 130 90 40 178 32" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5" opacity=".6"/><circle r="5" fill="currentColor"><animateMotion dur="5s" repeatCount="indefinite" path="M20 118C70 130 90 40 178 32"/></circle><text x="12" y="140" font-size="10" fill="currentColor">YVR</text><text x="138" y="22" font-size="10" fill="currentColor">Whistler</text></svg>';
   },
 
-  "Little Cook Book": function () {
+  "Little Cookbook": function () {
     return `<svg viewBox="0 0 320 220" aria-hidden="true">
       <g transform="rotate(-3 160 110)">
         <path d="M27 52 Q91 35 160 53 Q226 35 293 52 L293 176 Q232 163 160 182 Q88 164 27 176Z" fill="#bfa794" opacity=".55" transform="translate(0 5)"/>
@@ -1518,6 +1284,8 @@ var S = {
 };
 
 function scene(p) {
+  var cover = covers[p.slug];
+  if (cover) return '<div class="sc poster '+p.slug+'" aria-hidden="true">'+cover()+'</div>';
   var f = S[p.n];
   return '<div class="sc" style="background:' + p.bg + ';color:' + p.fg + '" role="img" aria-label="Animated illustration for the ' + E(p.n) + ' project">'
     + (f ? f() : '<span style="padding:24px;font-size:1.4rem;text-align:center">' + E(p.line) + '</span>')
@@ -1535,31 +1303,36 @@ function visibleIndices() {
   return list.length ? list : P.map(function (_, i) { return i; });
 }
 
-function box(id, g, sectionId) {
-  var html = P.map(function (p, i) {
-    if (p.g !== g) return "";
-    if (activeFilter !== "all" && p.cat !== activeFilter) return "";
-    var cls = g === "f" ? "feat" : "card";
-    var styleAttr = g === "f" ? ' style="' + sty(p) + '"' : "";
-    return '<button class="' + cls + '" type="button" data-i="' + i + '"' + styleAttr + '>'
-      + scene(p)
-      + '<div class="card-meta"><span class="project-status">' + E(p.status) + '</span><span class="card-cue" aria-hidden="true">Details ↗</span></div>'
-      + '<h3>' + E(p.n) + '</h3>'
-      + '<p class="k">' + E(p.kind) + '</p>'
-      + '</button>';
-  }).join("");
-  document.getElementById(id).innerHTML = html;
-  var sec = document.getElementById(sectionId);
-  if (sec) sec.hidden = !html;
-}
-
+var covers = {
+  "cageside-ledger":function(){return '<img src="assets/ledger.webp" alt="" fetchpriority="high"><svg viewBox="0 0 600 375" aria-hidden="true"><g fill="white" stroke="white" stroke-width="1.8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="1000" letter-spacing="-2" font-style="italic"><text x="300" y="183" font-size="50" textLength="222" lengthAdjust="spacingAndGlyphs">CAGESIDE</text><text x="300" y="227" font-size="53" textLength="222" lengthAdjust="spacingAndGlyphs">LEDGER</text></g></svg>'},
+  "dream-portals":function(){return '<img src="assets/moon.webp" alt="" fetchpriority="high"><b>Dream<br><i>Portals</i></b>'},
+  "little-cook-book":function(){return '<img loading="lazy" src="assets/kitchen.webp" alt=""><b>Little<br>Cookbook</b>'},
+  "taro":function(){
+    var strokes='';
+    for(var i=0;i<48;i++){
+      var y=i*6.5;
+      strokes+='<path d="M-30 '+(86+y)+' C 160 '+(226-y*0.5)+' 190 '+(y-150)+' 318 '+(65+y)+' S475 '+(370-y)+' 635 '+(100+y*.77)+'"/>';
+    }
+    return '<svg viewBox="0 0 600 375" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#476ec2" stroke-width="1" opacity=".75">'+strokes+'</g></svg><b>TARO</b>';
+  }
+};
 function renderAll() {
-  box("feats", "f", "work");
-  box("prod", "p", "products");
-  box("more", "m", "more-work");
-  watchScenes(document);
+  var gallery=document.getElementById('gallery');
+  if(sceneObserver) gallery.querySelectorAll('.sc').forEach(function(el){sceneObserver.unobserve(el)});
+  gallery.innerHTML=visibleIndices().map(function(i){
+    var p=P[i];
+    var visual=p.shots?'<div class="sc screenshot" style="background:'+p.bg+'"><img loading="lazy" src="'+p.shots[0]+'" alt=""></div>':scene(p);
+    return '<button class="entry" type="button" data-i="'+i+'" aria-haspopup="dialog">'+visual+'<span class="caption"><strong>'+E(p.n)+'</strong><span>'+E(p.kind)+'</span></span></button>';
+  }).join('');
+  watchScenes(gallery);
 }
-
+function changeView(list){
+  document.getElementById("gallery").classList.toggle("list",list);
+  document.getElementById("listView").setAttribute("aria-pressed",String(list));
+  document.getElementById("gridView").setAttribute("aria-pressed",String(!list));
+}
+document.getElementById("gridView").onclick=function(){changeView(false)};
+document.getElementById("listView").onclick=function(){changeView(true)};
 var R = document.documentElement;
 var sceneObserver = typeof IntersectionObserver !== "undefined"
   ? new IntersectionObserver(function (entries) {
@@ -1593,6 +1366,8 @@ renderAll();
 
 var filterPills = document.querySelectorAll(".fp");
 filterPills.forEach(function (btn) {
+  var cat=btn.dataset.filter;
+  btn.querySelector('.cnt').textContent=P.filter(function(p){return cat==="all"||cat===p.cat}).length;
   btn.addEventListener("click", function () {
     activeFilter = btn.getAttribute("data-filter") || "all";
     filterPills.forEach(function (b) {
@@ -1667,14 +1442,14 @@ function openProject(i, opts) {
     + '<div class="case-layout">'
     + '<div class="case-copy">'
     + '<p class="d">' + E(p.d) + '</p>'
-    + '<a class="vis" href="' + E(p.u) + '" target="_blank" rel="noopener">' + E(p.linkLabel) + ' <span aria-hidden="true">↗︎</span></a>'
+    + '<a class="vis" href="' + E(p.u) + '" target="_blank" rel="noopener">' + E(p.linkLabel) + '</a>'
     + '</div>'
     + visual
     + '<ul class="fl" aria-label="Project features">' + details + '</ul>'
     + '</div>'
     + '<div class="modal-nav" aria-label="Browse projects">'
-    + '<button class="modal-step prev" type="button" data-step="' + adj.prev + '"><small>← Previous</small><span>' + E(prev.n) + '</span></button>'
-    + '<button class="modal-step next" type="button" data-step="' + adj.next + '"><small>Next →</small><span>' + E(next.n) + '</span></button>'
+    + '<button class="modal-step prev" type="button" data-step="' + adj.prev + '"><small>Previous</small><span>' + E(prev.n) + '</span></button>'
+    + '<button class="modal-step next" type="button" data-step="' + adj.next + '"><small>Next</small><span>' + E(next.n) + '</span></button>'
     + '</div>';
 
   document.getElementById("cl").onclick = function () { dl.close(); };
@@ -1726,17 +1501,19 @@ function syncFromHash() {
     if (dl.open) dl.close();
     return;
   }
+  if(m[1]==="little-cookbook") m[1]="little-cook-book";
   var idx = P.findIndex(function (p) { return p.slug === m[1]; });
   if (idx !== -1) openProject(idx, { skipHash: true });
 }
 window.addEventListener("hashchange", syncFromHash);
 syncFromHash();
+if(location.hash==="#products"){document.querySelector('[data-filter="app"]').click();document.getElementById('work').scrollIntoView()}
 
 /* Theme Toggle (synced with Sauce Studio) */
 var themeBtn = document.getElementById("th");
 function syncThemeButton() {
   var isLight = R.getAttribute("data-theme") === "light";
-  themeBtn.textContent = isLight ? "Dark" : "Light";
+  themeBtn.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">'+(isLight?'<path d="M20.5 14.5A9 9 0 0 1 9.5 3.4a9 9 0 1 0 11 11Z"/>':'<circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>')+'</svg>';
   themeBtn.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
   themeBtn.setAttribute("aria-pressed", String(isLight));
 }
