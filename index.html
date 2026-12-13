@@ -569,8 +569,7 @@ dialog::backdrop {
 <footer id="contact">
   <h2>Get in touch.</h2>
   <div class="ln">
-    <a href="mailto:loganxaaryan@gmail.com">loganxaaryan@gmail.com</a>
-    <a href="https://loganxaaryan-a11y.github.io/sauce-studio/" target="_blank" rel="noopener">Visit Sauce Studio</a>
+    <a href="https://loganxaaryan-a11y.github.io/sauce-studio/#contact" target="_blank" rel="noopener">Start a project with Sauce Studio</a>
     <a href="https://github.com/loganxaaryan-a11y" target="_blank" rel="noopener">GitHub</a>
     <a href="https://x.com/loganxbtc" target="_blank" rel="noopener">Message me on X</a>
   </div>
@@ -1386,6 +1385,8 @@ var activeIndex = -1;
 var lastTrigger = null;
 
 function unwatchModal() {
+  var audio = mc.querySelector("audio");
+  if (audio) audio.pause();
   if (sceneObserver) {
     mc.querySelectorAll(".sc").forEach(function (el) { sceneObserver.unobserve(el); });
   }
@@ -1445,6 +1446,7 @@ function openProject(i, opts) {
     + '<a class="vis" href="' + E(p.u) + '" target="_blank" rel="noopener">' + E(p.linkLabel) + '</a>'
     + '</div>'
     + visual
+    + (p.slug === 'dream-portals' ? '<div class="listen"><strong>Bus to the Moon · 28-second preview</strong><audio aria-label="Listen to Bus to the Moon" controls preload="metadata" src="assets/bus.mp3"></audio></div>' : '')
     + '<ul class="fl" aria-label="Project features">' + details + '</ul>'
     + '</div>'
     + '<div class="modal-nav" aria-label="Browse projects">'
@@ -1485,7 +1487,7 @@ document.addEventListener("click", function (e) {
 });
 
 document.addEventListener("keydown", function (e) {
-  if (!dl.open || activeIndex === -1) return;
+  if (!dl.open || activeIndex === -1 || e.target.closest("audio")) return;
   if (e.key === "ArrowLeft") {
     e.preventDefault();
     openProject(getAdjacentIndices(activeIndex).prev);
